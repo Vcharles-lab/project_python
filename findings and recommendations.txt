@@ -1,0 +1,141 @@
+which countries recorded the highest number of air crashes?
+findings: Russia has the highest number of air crashes(252), followed by argentina(240)
+and united state(237).the entry labeled "None" suggests some crash records lack country
+information,which affects data quality.other countries with high crash counts include
+brazilindia,switzerland,france,colombia,china,each with over 130 incidents.this chart
+highlights global distribution,showing that air crashes are not limited to a single country.
+recommendations:improve data completeness by investigating and filling the "None" or missing
+country entries.conduct deeper analysis into why countries like russia,argentina,and united state
+have higher crash counts.consider factors like traffic volume,aircraft age,weather or infrastructure.
+promote stricter safety protocols and aviation oversight in countries with high incidents.use this
+data to inform international aviation safety collaborations and policy enhancements.
+
+which year recorded the highest number of air crashes?
+findingss: The peak year was [1946] with 88 crashes.Overall crashes show a rising
+trend from 1945 - 1946, after 1946 the crashes start declining again.Despite the
+general downward trend, some later years still saw high crashes. 
+recommendation: study what caused the spike in crashes in 1946, possibly due to
+post-WWII aviation expansion or poor regulations. Even with overall improvement,
+years like 1989 had high crash counts suggesting that complacency or system gaps
+might cause reversals.Emphasize regular training and strict maintenance standards
+across all airlines.
+
+Are crashes more common in certain months?
+findings: december recorded the highest aircrashes (497), suggesting increased risk
+during this period. Other months with high crash count include january(467),
+september(453) and august(452). feburary had the fewest crashes(362), followed
+closely by june(367). peak months(december,january,august) coincide with major
+holidays or travel periods, possibly increasing flight volume and risk. most
+months fall between 420 - 450 crashes, showing relatively consistent crash rates
+except for spikes in certain months.
+recommendations: focus aviation safety checks and strict regulations during
+december and january, when crash rates are highest. implement special air traffic
+control protocols during high-travel months like august and december to manage
+volume better.
+
+Which Operator have the recorded most crashes?
+findings: unknown Operator ("None") has the highest count of air crashes(234),
+suggesting many incidents were not linked to a known airline possibly military,
+private or poorly documented. Aeroflot has the highest crashes(188), indicating a
+historically high incident rate. military also had a significant crashes(92),
+showing military aviation risks.commercial airlines like france air and lufthansa
+each had 57crashes, while pan american airways,indian airlines and china aviation
+had moderate crash count.
+recommendations: Authorities should improve data reporting and traceability to
+reduce the number of crashes with unidentified operator.Airlines like Aeroflot
+and france air should be studied for historical safety lapses,with lessons 
+applied to modern aviation. enhanced protocols and trainig are needed for 
+military aircraft, as shown by the crash count for U.S military forces.
+
+Average aboard per crashes over years?
+findings: early years(1908-1920) had a low average number of people aboard per
+crash, often fewer than 30 passengers. 1908 and 1909 recorded very low values 
+(2 and 1.5), suggesting very small aircraft or limited passenger flights. A
+slight increase occurred by 1915-1916, with averages reaching 21.8-30 people. The
+data is sparse, and some years(like 1919 and 1920) had very low averages again,
+indicating inconsistency in early aviation development or record-keeping.The box
+plot likely shows increasing variability over time, with a wider range of people 
+aboard in later years.
+recommendations: early aviation data appears inconsistent. establishing better
+historical documentation is important for research and safety analysis.
+understanding how the number of people aboard affects crash outcomes can help
+improve aircraft design and evacuation protocols.
+
+Average fatalities per crash by decade?
+findings: early 1900s(1900-1930) had low average fatalities, likely due to small
+aircraft with fewer passengers.A steady increase in fatalities began in 1940s, 
+peaking in 1970s with an average of 32.28 fatalities per crash the highest on the
+chart.After the 1970s peak, there's a slight decline in the 1980s(30.49) and
+further in the 1990s(25.26), though still significantly higher than early decades
+recommendations: As planes grew in capacity so did the impact of crashes. continous
+innovation in safety systems(e.g., crash-resistant designs,better evacuation 
+protocols) is essential. the rise in average fatalities shows a need for stricter
+global enforcement of aviation safety standards, especially from the 1950s onward.
+investigate why the 1960s-1980s had higher fatalities were there design flaws,
+pilot training issues, or maintenance lapses.
+
+What proportion of crashes happened during each quarter of the year (Q1 -Q4)?
+findings: Q4(oct-dec) recorded the highest number of crashes(1368), followed
+closely by Q3(jul-sept) with 1333 crashes.Q1(jan-mar) had 1256 crashes, slightly
+lower than Q3 and Q4. Q2(apr-jun) recorded the lowest number of crashes(1078),
+making it the safest quarter in the dataset. there's a noticeable increase in 
+crashes during the second half of the year(Q3 & Q4) compared to the first half.
+recommendations: These quarters may coincide with higher travel volumes, weather
+challenges, or holiday rushes making extra vigilance and maintenance crucial. 
+investigate whether weather conditions, air traffic, or operational stress in 
+Q3-Q4 contribute to the higher crash counts. ensure proper rest schedules during
+the busy second half of the year to reduce human error. airports and airlines
+should strengthen safety inspections and oversight during high-risk quarters.
+
+Which Location are most frequently involved in crashes?
+findings: moscow russia has the highest number of recorded crashes, followed by
+manila(philippines) and newyork(USA).Other major crash Locations include sao paulo
+(brazil), cairo(egypt), bogota(colombia) and rio de janeiro (brazil).Large cities
+and capital regions dominate the list, likely due to higher air traffic volume,
+dense airspace, or aging infrastructure.Locations such as tehran,chicago and areas
+near moscow also show significant crash counts, indicating either regional risks or
+high aviation activity.
+recommendations: high-density Locations like moscow and newyork need advanced
+air traffic systems to manage congestion and avoid mid-air incidents. ensure airports
+in high-crash cities receive upgraded technology, better runways, and enhanced safety
+protocols. frequent crash areas should enforce rigorous pilot certification and 
+recurrent safety training. each city should assess crash patterns(e.g., weather,
+terrain,traffic) and implement region-specific safety improvement.
+
+How crashes decreased in recent decades compared to the past?
+findings:Air crashes increased significantly from the 1900s to the 1950s,peaking in
+the 1950s(653crashes) and remaining high through the 1960s(652) and 1970s(612).A noticeable
+decline began in the 1980s(553 crashes) and continued through the 1990s(633).The chart highlights
+a 95.4% drop in crashes from peak decades to more recent ones, indicating a major improvement
+in aviation safety.
+recommendations:Maintain and enhance modern safety protocols, technologies, and aircraft engineering
+improvements that contributed to the decline in crashes.Analyze crash data from the 1950s-1970s to
+identify root causes and ensure such risks are permanently mitigated.Ensure that safety standards adopted
+in recent decades are implemented worldwide, especially in regions still developing their aviation infrastructure.
+Educate passengers and airline staff on emergency protocols to complement technical safety with human
+readiness.
+
+Which manufacturers have the highest number of crashes?
+findings:Douglas aircraft had the highest number of crashes(1005), significantly more than any other
+manufacturer.Boeing and antonov follow, with 388 and 286 crashes respectively.The rest of the manufacturers(lockheed,
+de havilland,ilyushin,fokker, etc) have noticeably lower crash counts, all under 250.There's a sharp drop in  crash
+number after douglas, indicating a large gap between the most affected manufacturer and others.
+recommendations: Review the aircraft models under douglas to identify why they have such a high crash rate.Consider
+age, maintenance history,  and usage patterns.Encourage standardized safety and crash reporting across all manufacturers
+to better track trends. if high-crash manufacturers like douglas and antonov involve older aircraft, recommend
+phasing out of ugrading fleets.
+
+Overall findings 
+The data shows that air crashes have varied significantly over time,with a noticeable peak in the mid-20th century
+followed by a steady decline in recent decades.certain months,quarters,Locations,country,manufacturers and 
+operator appears more frequently in crash records,indicating patterns in timing,geography and aircraft design.
+additionally,some operators and aircraft types are more commonly involved in crashes, and the number of people
+aboard and fatalities per crash has evolved over time.missing or unreported data also suggests gaps in historical
+record-keeping
+
+Overall recommendation
+Continue investing in aviation safety technologies and regular fleet maintenance to maintain and improve the
+current downward trend in crashes.strengthen global reporting systems to ensure complete and accurate crash data.
+enhance training and monitoring,especially in regions and seasons with historically higher crash rates.phase out
+older aircraft models that shows a higher frequency of accidents.encourage collaboration across countries and 
+operators to share safety practices and improve international aviation standards.

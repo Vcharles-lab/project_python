@@ -1,0 +1,10 @@
+which countries recorded the highest number of air crashes
+which year recorded the highest number of air crashes
+Are crashes more common in certain months
+Which Operator have the recorded most crashes
+Average aboard per crashes over years
+Average fatalities per crash by decade
+What proportion of crashes happened during each quarter of the year (Q1 -Q4)
+Which Location are most frequently involved in crashes
+How crashes decreased in recent decades compared to the past
+Which manufacturers have the highest number of crashes
